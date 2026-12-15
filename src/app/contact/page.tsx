@@ -46,7 +46,11 @@ export default function ContactPage() {
             </p>
             <p className="flex items-center gap-2.5 text-[#A9B1BD]">
               <Phone className="w-4 h-4 text-[#D4B483] shrink-0" />
-              <a href="tel:07926765091" className="text-[#F5EFE6] hover:text-[#F0D9A8] font-medium">
+              <a href="tel:+919825489873" className="text-[#F5EFE6] hover:text-[#F0D9A8] font-medium">
+                +91 98254 89873
+              </a>
+              <span>•</span>
+              <a href="tel:07926765091" className="text-[#A9B1BD] hover:text-[#F0D9A8]">
                 079 2676 5091
               </a>
             </p>
@@ -76,7 +80,7 @@ export default function ContactPage() {
                 <Phone className="w-3.5 h-3.5" /> Call Showroom
               </a>
               <a
-                href="https://wa.me/917926765091"
+                href="https://wa.me/919825489873"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs"

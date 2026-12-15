@@ -29,6 +29,6 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ reply });
   } catch {
-    return NextResponse.json({ reply: "Please reach our concierge on WhatsApp at +91 98200 00000." });
+    return NextResponse.json({ reply: "Please reach our concierge on WhatsApp at +91 98254 89873." });
   }
 }

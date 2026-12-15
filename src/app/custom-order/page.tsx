@@ -109,7 +109,7 @@ function CustomOrderContent() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a
-              href={`https://wa.me/919820000000?text=${encodeURIComponent(
+              href={`https://wa.me/919825489873?text=${encodeURIComponent(
                 `Namaste S. V. Jewellers! I just submitted Custom Order Quotation ${createdQuote} for a ${form.jewelleryType} in ${form.metal}.`
               )}`}
               target="_blank"

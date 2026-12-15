@@ -49,7 +49,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
     setPincodeMsg(`Free Insured Delivery available to ${pincode} in ${product.deliveryDays}–${product.deliveryDays + 2} days.`);
   };
 
-  const whatsappUrl = `https://wa.me/919820000000?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/919825489873?text=${encodeURIComponent(
     `Namaste S. V. Jewellers! I'd like to enquire about ${product.name} (SKU: ${product.sku}), currently ${formatINR(price.totalPrice)}.`
   )}`;
 

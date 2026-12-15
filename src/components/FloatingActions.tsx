@@ -36,7 +36,7 @@ export function FloatingActions() {
         ...prev,
         {
           role: "bot",
-          text: `Today's 22K Gold rate is ${formatINR(rates.gold22k)}/g. You can also reach our jewellery stylists on WhatsApp at +91 98200 00000.`,
+          text: `Today's 22K Gold rate is ${formatINR(rates.gold22k)}/g. You can also reach our jewellery stylists on WhatsApp at +91 98254 89873.`,
         },
       ]);
     }
@@ -100,7 +100,7 @@ export function FloatingActions() {
 
         <div className="flex items-center gap-2.5">
           <a
-            href="tel:+919820000000"
+            href="tel:+919825489873"
             aria-label="Call Now"
             title="Call S. V. Jewellers"
             className="w-11 h-11 rounded-full bg-[#11171F] border border-[#D4B483]/50 text-[#F0D9A8] flex items-center justify-center shadow-lg hover:scale-105 transition"
@@ -116,7 +116,7 @@ export function FloatingActions() {
             <Sparkles className="w-5 h-5" />
           </button>
           <a
-            href="https://wa.me/919820000000?text=Namaste%20S.%20V.%20Jewellers!%20I%20would%20like%20to%20enquire%20about%20custom%20jewellery."
+            href="https://wa.me/919825489873?text=Namaste%20S.%20V.%20Jewellers!%20I%20would%20like%20to%20enquire%20about%20custom%20jewellery."
             target="_blank"
             rel="noreferrer"
             aria-label="Enquire on WhatsApp"

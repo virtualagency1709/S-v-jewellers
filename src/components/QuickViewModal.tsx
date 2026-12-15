@@ -113,7 +113,7 @@ export function QuickViewModal() {
                 <ShieldCheck className="w-3.5 h-3.5" /> Full Details
               </Link>
               <a
-                href={`https://wa.me/919820000000?text=${whatsappText}`}
+                href={`https://wa.me/919825489873?text=${whatsappText}`}
                 target="_blank"
                 rel="noreferrer"
                 className="py-2.5 rounded-xl bg-emerald-600/90 hover:bg-emerald-500 text-white text-xs text-center flex items-center justify-center gap-1"

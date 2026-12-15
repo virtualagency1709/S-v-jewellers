@@ -94,7 +94,9 @@ export function Footer() {
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#D4B483] shrink-0" />
-                <a href="tel:07926765091" className="hover:text-[#F0D9A8]">079 2676 5091 (Mon–Sat: 10:30 AM – 8 PM)</a>
+                <a href="tel:+919825489873" className="hover:text-[#F0D9A8]">+91 98254 89873</a>
+                <span>•</span>
+                <a href="tel:07926765091" className="hover:text-[#F0D9A8]">079 2676 5091</a>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#D4B483] shrink-0" />

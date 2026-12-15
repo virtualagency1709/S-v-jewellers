@@ -28,8 +28,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 18,
     "images": [
       "https://images.unsplash.com/photo-1605100804763-247f67b3557e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1740158248276-7d5c0a3e684f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1677993185897-c1930441493b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1762505464446-c0760d740aee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Maharani Solitaire Diamond Ring crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित महारानी सॉलिटेयर डायमंड रिंग।",
@@ -69,8 +68,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 25,
     "images": [
       "https://images.unsplash.com/photo-1762505464779-17f78cbfa8b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1617038220319-276d3cfab638?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1605100804567-1ffe942b5cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1589128777073-263566ae5e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Noor-e-Jahan Diamond Choker crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित नूर-ए-जहाँ डायमंड चोकर।",
@@ -102,9 +100,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1598560917807-1bae44bd2be8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1590166223826-12dee1677420?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1681276169450-4504a2442173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1605100804567-1ffe942b5cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1761569105762-c54a69466d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Chandni Marquise Diamond Drops crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित चांदनी मार्कीज़ डायमंड झुमके।",
@@ -136,9 +133,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1780250784120-c83d1bbbebe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1651160670627-2896ddf7822f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1719924998065-0c60e329ef58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1598560917807-1bae44bd2be8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1685970731194-e27b477e87ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Aanya Diamond Tennis Bracelet crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित आन्या डायमंड टेनिस ब्रेसलेट।",
@@ -175,9 +171,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1763129636638-615f11f1ad80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1740020264730-eb66ebc96627?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1681276170092-446cd1b5b32d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1780250784120-c83d1bbbebe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1682823544433-aae34df4e3da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Kavya Diamond Mangalsutra crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित काव्या डायमंड मंगलसूत्र।",
@@ -209,9 +204,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1768423685978-42fe24ec39a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1719924998065-0c60e329ef58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1771515411694-57fb626159d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Tara Heart Solitaire Pendant crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित तारा हार्ट सॉलिटेयर पेंडेंट।",
@@ -243,9 +237,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1607703829739-c05b7beddf60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1671644730555-916aa8d8157f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1678727213742-a72832c1e3ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1763129636638-615f11f1ad80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1693213085235-ea6deadf8cee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Rajwada Men Diamond Signet Ring crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित रजवाड़ा मेन्स डायमंड रिंग।",
@@ -284,9 +277,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1613945407943-59cd755fd69e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1626784215013-13322cb0e471?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1481980235850-66e47651e431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1786052337650-9e1c0dd01f5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Zoya Emerald-Cut Diamond Studs crafted by S. V. Jewellers master artisans with IGI Certified + BIS 750 assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा IGI Certified + BIS 750 प्रमाणन के साथ निर्मित ज़ोया एमरल्ड-कट डायमंड स्टड्स।",
@@ -318,9 +310,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "https://images.unsplash.com/photo-1783541507490-edb026e2a961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1679156271456-d6068c543ee7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1690175867343-2af70ea57537?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Kashi Heritage Temple Haram crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित काशी हेरिटेज टेम्पल हारम।",
@@ -358,8 +349,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 25,
     "images": [
       "https://images.unsplash.com/photo-1771734065116-61e16b353ded?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1690175867343-2af70ea57537?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Surya Filigree Gold Kadas crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित सूर्या फिलिग्री गोल्ड कड़ा।",
@@ -396,9 +386,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1685970731194-e27b477e87ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1780565336527-34922b59aa57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1758995116383-f51775896add?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Nawab 22K Rope Gold Chain crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित नवाब 22K रोप गोल्ड चेन।",
@@ -430,9 +419,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1722410180670-b6d5a2e704fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1758995116383-f51775896add?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1773929345739-94db8a4ccd0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1780565336527-34922b59aa57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1617191880362-aac615de3c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Saubhagya 22K Gold Ring crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित सौभाग्य 22K गोल्ड रिंग।",
@@ -471,9 +459,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1617191880362-aac615de3c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1786052337650-9e1c0dd01f5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1722410180670-b6d5a2e704fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1611598935678-c88dca238fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Lakshmi 22K Gold Coin (10g) crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित लक्ष्मी 22K सोने का सिक्का।",
@@ -505,9 +492,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1611598935678-c88dca238fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1724762183134-c17cf5f5bed2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1773929345739-94db8a4ccd0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1655707063513-a08dad26440e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Meenakari Jhumka Gold Earrings crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित मीनाकारी झुमका गोल्ड ईयररिंग्स।",
@@ -539,9 +525,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1601121141418-c1caa10a2a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1671641737519-841d15b5211f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1705326452390-3ecf6070595f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1622569393438-a875792bd3d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Om Shree 22K Gold Pendant crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित ओम श्री 22K गोल्ड पेंडेंट।",
@@ -573,9 +558,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1623321673989-830eff0fd59f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1655707063513-a08dad26440e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1518370265276-f22b706aeac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1655707063092-5c4509de41b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Aarav Baby Gold Kada crafted by S. V. Jewellers master artisans with BIS 916 HUID Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 916 HUID Hallmarked प्रमाणन के साथ निर्मित आरव बेबी गोल्ड कड़ा।",
@@ -613,8 +597,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 18,
     "images": [
       "https://images.unsplash.com/photo-1684868265715-03e19a3e0e00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1732706751112-62295efec574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1724762183683-251ce8b09d08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1651160670627-2896ddf7822f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Zoya Swiss-Cut C.Z. Bridal Set crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित ज़ोया स्विस-कट सी.ज़ेड. ब्राइडल सेट।",
@@ -647,8 +630,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 25,
     "images": [
       "https://images.unsplash.com/photo-1756483560049-e7b2208f99a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1621939745912-aad97fd3a34d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1610173826014-d131b02d69ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1615655114865-4cc1bda5901e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Ira Cocktail C.Z. Halo Ring crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित इरा कॉकटेल सी.ज़ेड. हेलो रिंग।",
@@ -687,9 +669,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1610276347467-2f3a6053d297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1727990864588-757416bf8062?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1724762178439-1f93ad3f3cb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1610173826014-d131b02d69ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1603974372039-adc49044b6bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Meera C.Z. Chandbali Earrings crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित मीरा सी.ज़ेड. चांदबाली।",
@@ -721,9 +702,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1570212773364-e30cd076539e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1701777892770-df3bf8006fd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1740674570259-a47d713a2976?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1610276347467-2f3a6053d297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1608508644127-ba99d7732fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Kiran Daily Wear C.Z. Studs crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित किरण डेली वियर सी.ज़ेड. स्टड्स।",
@@ -755,9 +735,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1594140700783-f9e70c7abc25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1740020266177-d4cae0fd36b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1669977749936-1343d0b0b4d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1570212773364-e30cd076539e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Riya C.Z. Layered Necklace crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित रिया सी.ज़ेड. लेयर्ड नेकलेस।",
@@ -789,9 +768,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1688382654723-a7366006519b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1589095053205-8fc842336f4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1587271598589-3f91d0872f66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1740674570259-a47d713a2976?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1671644730555-916aa8d8157f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Nandini C.Z. Reception Set crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित नंदिनी सी.ज़ेड. रिसेप्शन सेट।",
@@ -823,9 +801,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1737515031439-2998a5bfcb6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1584811644165-33db3b146db5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1724762184456-002573e89988?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1594140700783-f9e70c7abc25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1723802205505-2f88b2227718?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Diya Solitaire C.Z. Ring crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित दीया सॉलिटेयर सी.ज़ेड. रिंग।",
@@ -864,9 +841,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1737515024800-5275fe7ee929?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1652374968229-a66a1c170c04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1688382654723-a7366006519b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1626784215013-13322cb0e471?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Suhana C.Z. Choker Set crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित सुहाना सी.ज़ेड. चोकर सेट।",
@@ -898,9 +874,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "https://images.unsplash.com/photo-1603561596112-0a132b757442?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1622569393438-a875792bd3d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1499899833954-5ecd9439d17f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1603561589171-f8f02d8d6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Blush Aura 18K Rose Gold Bangle crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित ब्लश ऑरा 18K रोज़ गोल्ड कंगन।",
@@ -937,9 +912,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "https://images.unsplash.com/photo-1603561596973-8166e9e089d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1655707063092-5c4509de41b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1671641737656-97bbe3bbeebb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1603561589155-91da49cfa8d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1786228578869-71ecde3dc43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Elysian Rose Gold Infinity Pendant crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित इलिशियन रोज़ गोल्ड पेंडेंट।",
@@ -971,9 +945,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1726256677740-dfd61fa1af26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1681276170076-d3860cc735f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1603561589171-f8f02d8d6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1777126413365-f4113a23eeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1631982690223-8aa4be0a2497?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Tara Rose Gold Couple Bands crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित तारा रोज़ गोल्ड कपल रिंग्स।",
@@ -1012,9 +985,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1603561589155-91da49cfa8d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1679156272446-30738eb5c4e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1678972161719-ee9e3504919c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1603561593143-2d9242789dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1784822041171-13e87aebc1bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Siya Rose Gold Hoop Earrings crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित सिया रोज़ गोल्ड हूप ईयररिंग्स।",
@@ -1046,9 +1018,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1777126413365-f4113a23eeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1655707063473-3ee2e5b5eeb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1603561593143-2d9242789dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1592752411501-b62f219cf9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1713950920412-97799efdf870?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Vanya Rose Gold Tennis Bracelet crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित वान्या रोज़ गोल्ड ब्रेसलेट।",
@@ -1085,9 +1056,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1592752411501-b62f219cf9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1655707063475-1381a4c0a63a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1739450070953-4aaf6874da1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1727726225026-7730bbcd5062?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1766174731065-551e4bdb0a23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Aadhya Rose Gold Halo Ring crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित आध्या रोज़ गोल्ड हेलो रिंग।",
@@ -1126,9 +1096,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1727726225026-7730bbcd5062?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1679768606052-be0b8a88fef1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1565817292726-56c96f34355b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1565817292726-56c96f34355b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1769038936714-0c0ac933c379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Meher Rose Gold Drop Earrings crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित मेहर रोज़ गोल्ड ड्रॉप ईयररिंग्स।",
@@ -1161,8 +1130,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 67,
     "images": [
       "https://images.unsplash.com/photo-1588909006332-2e30f95291bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1655707063496-e1c00b3280de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1740567177735-b3a751eb3891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1611955167811-4711904bb9f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Rhea Rose Gold Solitaire Pendant crafted by S. V. Jewellers master artisans with BIS 750 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा BIS 750 Hallmarked प्रमाणन के साथ निर्मित रिया रोज़ गोल्ड पेंडेंट।",
@@ -1195,8 +1163,7 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 18,
     "images": [
       "https://images.unsplash.com/photo-1762505464529-1a37df13674f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676291055501-286c48bb186f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1783347337364-4f4f5035d9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1589674781759-c21c37956a44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Luna 925 Sterling Solitaire Ring crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित लूना 925 स्टर्लिंग रिंग।",
@@ -1235,9 +1202,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "https://images.unsplash.com/photo-1605884878538-6468614df578?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676120963306-8969fa6a810e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1511253819057-5408d4d70465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1783347337364-4f4f5035d9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1779235608056-37b27ebeefc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Aria 925 Silver Tennis Bracelet crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित आरिया 925 सिल्वर ब्रेसलेट।",
@@ -1274,9 +1240,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://plus.unsplash.com/premium_photo-1661645473770-90d750452fa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1721103428054-6bcf4f655594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1763029513623-37d488cb97b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1605884878538-6468614df578?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1758712508646-49eb3ced4e89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Arjun 925 Silver Cuban Chain crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित अर्जुन 925 सिल्वर चेन।",
@@ -1308,9 +1273,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1588444968576-f8fe92ce56fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1680181362119-5c9bf196805f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1761222101900-9c9e34fac2ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1511253819057-5408d4d70465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1601244732063-bcaac519db4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Nisha 925 Silver Evil-Eye Anklet crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित निशा 925 सिल्वर एंकलेट।",
@@ -1342,9 +1306,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://plus.unsplash.com/premium_photo-1674255466849-b23fc5f5d3eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676303679145-8679f5ceeb16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1612239396116-4da3087f8f79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1763029513623-37d488cb97b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1565206077209-0e7e57b6c152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Zara 925 Pearl Drop Earrings crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित ज़ारा 925 पर्ल ईयररिंग्स।",
@@ -1376,9 +1339,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1761735489573-15b2d60280f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676120963358-be514060350b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676329945867-01c9975aa9d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1761222101900-9c9e34fac2ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1679156271420-e6c596e9c10a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Kriti 925 Silver Infinity Ring crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित कृति 925 सिल्वर रिंग।",
@@ -1417,9 +1379,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://plus.unsplash.com/premium_photo-1681276170291-27698ccc0a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1682097691349-afa9e86a166c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1550368566-f9cc32d7392d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1612239396116-4da3087f8f79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1583937443566-6fe1a1c6e400?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Dev 925 Silver Box Chain crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित देव 925 सिल्वर बॉक्स चेन।",
@@ -1451,9 +1412,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1639065643006-e217c4fee12e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676485261309-784d67817972?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1620968867360-5cda83d2bffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1761735489573-15b2d60280f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1768423685978-42fe24ec39a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Sana 925 Silver Charm Bracelet crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित सना 925 चार्म ब्रेसलेट।",
@@ -1490,9 +1450,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "https://images.unsplash.com/photo-1676301086281-e65f219c7f22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1787769499628-cc33a6c79ad9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1674748385691-a185ad303097?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1721103428054-6bcf4f655594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1676329945867-01c9975aa9d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Dulhan Ghungroo Bridal Payal crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित दुल्हन घुंघरू ब्राइडल पायल।",
@@ -1524,9 +1483,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "https://images.unsplash.com/photo-1651395835317-d2868e8ebcac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1551122087-f99a4ade46ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1676296227404-9a7c32bb826d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676303679145-8679f5ceeb16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1550368566-f9cc32d7392d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Suhag Silver Bichiya Set (4 Pcs) crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित सुहाग चांदी की बिछिया सेट।",
@@ -1558,9 +1516,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1676301086269-e29839fbd6f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1761754642919-207d8dd8d1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1673285096704-f94a6712c243?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676120963358-be514060350b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1639065643006-e217c4fee12e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Maharaja Oxidised Silver Kada crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित महाराजा ऑक्सीडाइज़्ड सिल्वर कड़ा।",
@@ -1592,9 +1549,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1724896728449-fae038f93e59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1675600857281-0057e83f1fff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1787769499627-5f03e67076cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676485261309-784d67817972?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1620968867360-5cda83d2bffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Kundan Silver Kamarband crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित कुंदन चांदी की कमरबंद।",
@@ -1626,9 +1582,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1744722093742-aad22c7fa68b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1639189728127-eabab9a524cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1551122089-4e3e72477432?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676301086281-e65f219c7f22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1607703829739-c05b7beddf60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Shagun Silver Mangalsutra crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित शगुन चांदी मंगलसूत्र।",
@@ -1660,9 +1615,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1705575420317-daaed2ab4cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1667354155492-e75b59b5a7ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1709252790050-dce1ad9401c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1651395835317-d2868e8ebcac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1613945407943-59cd755fd69e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Rajasthani Kundan Payal Pair crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित राजस्थानी कुंदन पायल।",
@@ -1694,9 +1648,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1727404602610-a62b430e285c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1775651966150-8a476032e612?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1680206621646-9ed3399f3bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676296227404-9a7c32bb826d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1481980235850-66e47651e431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Bansuri Baby Silver Kada Pair crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित बांसुरी बेबी सिल्वर कड़ा।",
@@ -1728,9 +1681,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1778517304205-b0f999e4788c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1775652138507-17280f2a59a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1766560359717-c3b0b70e7610?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676301086269-e29839fbd6f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1518370265276-f22b706aeac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Meenakari Silver Bichiya Pair crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित मीनाकारी चांदी बिछिया।",
@@ -1762,9 +1714,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "/images/products/999-pure-silver-laxmi-ganesh-idol.jpg",
-      "https://plus.unsplash.com/premium_photo-1670612021006-a61be1729451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1664392243195-84cf230a11f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/999-pure-silver-laxmi-ganesh-idol.jpg"
     ],
     "description": "999 Pure Silver Laxmi-Ganesh Idol crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित 999 शुद्ध चांदी लक्ष्मी-गणेश मूर्ति।",
@@ -1796,9 +1746,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "/images/products/royal-nakshi-silver-pooja-thali.jpg",
-      "https://images.unsplash.com/photo-1786310146702-869307a90194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1695023265600-07f536e8ca4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/royal-nakshi-silver-pooja-thali.jpg"
     ],
     "description": "Royal Nakshi Silver Pooja Thali crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित रॉयल नक्काशी चांदी पूजा थाली।",
@@ -1830,9 +1778,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "/images/products/999-silver-swastik-coin-20g.jpg",
-      "https://images.unsplash.com/photo-1786310146761-706f601324f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1693011409981-d6033b77df51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/999-silver-swastik-coin-20g.jpg"
     ],
     "description": "999 Silver Swastik Coin (20g) crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित 999 चांदी स्वास्तिक सिक्का।",
@@ -1864,9 +1810,7 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "/images/products/silver-baby-bowl-spoon-set.jpg",
-      "https://images.unsplash.com/photo-1775651958524-e128964602cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1748370973875-4f75b2f3d4db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/silver-baby-bowl-spoon-set.jpg"
     ],
     "description": "Silver Baby Bowl & Spoon Set crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित चांदी बेबी कटोरी व चम्मच सेट।",
@@ -1898,9 +1842,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "/images/products/handcrafted-silver-glass-pair.jpg",
-      "https://images.unsplash.com/photo-1662434921965-3b71f180c6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1739841781605-2f16957513b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/handcrafted-silver-glass-pair.jpg"
     ],
     "description": "Handcrafted Silver Glass Pair crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित हस्तनिर्मित चांदी का गिलास।",
@@ -1932,9 +1874,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "/images/products/999-silver-diya-kalash-set.jpg",
-      "https://images.unsplash.com/photo-1623449567043-e0cad8ee793a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1658402218554-f108f838f106?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/999-silver-diya-kalash-set.jpg"
     ],
     "description": "999 Silver Diya & Kalash Set crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित 999 चांदी दीया और कलश सेट।",
@@ -1966,9 +1906,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "/images/products/silver-tulsi-plant-gift-article.jpg",
-      "https://plus.unsplash.com/premium_photo-1674581215484-e6242a37c51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1677596530876-504c24c9698f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/silver-tulsi-plant-gift-article.jpg"
     ],
     "description": "Silver Tulsi Plant Gift Article crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित चांदी का तुलसी पौधा गिफ्ट।",
@@ -2000,9 +1938,7 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "/images/products/999-silver-bal-gopal-idol.jpg",
-      "https://images.unsplash.com/photo-1714188662061-7189b3f81a9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1736605407810-86c6322e1c9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "/images/products/999-silver-bal-gopal-idol.jpg"
     ],
     "description": "999 Silver Bal Gopal Idol crafted by S. V. Jewellers master artisans with 925 / 999 Hallmarked assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा 925 / 999 Hallmarked प्रमाणन के साथ निर्मित 999 चांदी बाल गोपाल मूर्ति।",
@@ -2034,9 +1970,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "https://images.unsplash.com/photo-1654699576615-cef6f88d040c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1678908287197-7572473e068c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1623726564529-f07ede3b34be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1761754642919-207d8dd8d1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1613843351058-1dd06fda7c02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Burmese Pigeon-Blood Ruby (Manik) crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित बर्मीज़ माणिक रत्न (रूबी)।",
@@ -2068,9 +2003,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "https://plus.unsplash.com/premium_photo-1670615931324-2542d17dc3ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1613843351058-1dd06fda7c02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1731929315875-3ab60c006577?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1639189728127-eabab9a524cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1679531751641-79f78cbb5c0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Zambian Emerald (Panna) 5.1ct crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित ज़ाम्बियन पन्ना रत्न।",
@@ -2102,9 +2036,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1770372053533-d4a439ecc6b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1605821771565-35e0d046a2fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1675107360258-d43b56c21df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1551122089-4e3e72477432?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1664158040981-e6c48be04e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Ceylon Blue Sapphire (Neelam) crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित सीलोन नीलम रत्न।",
@@ -2136,9 +2069,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1685970730959-eb22c7b2bcd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1679531751641-79f78cbb5c0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1795604743330-e709dd384bd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1705575420317-daaed2ab4cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1731533621924-efa45b8f48a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Ceylon Yellow Sapphire (Pukhraj) crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित सीलोन पुखराज रत्न।",
@@ -2170,9 +2102,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1778000000809-0ca41be9452b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1736846895765-d0fa4a5e7887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1681276170610-8d9264aaccd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1709252790050-dce1ad9401c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1771922654039-93bbda6f1c84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "South Sea Pearl (Moti) 7.5ct crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित साउथ सी मोती (पर्ल)।",
@@ -2204,9 +2135,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1779867169776-4e47150a99a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1664158040981-e6c48be04e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1776261762008-d78c9b6c4ad6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1727404602610-a62b430e285c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1731533621957-d33e6939ae9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Italian Red Coral (Moonga) 6.2ct crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित इटालियन लाल मूंगा रत्न।",
@@ -2238,9 +2168,8 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1786228578869-71ecde3dc43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1653405507161-da7d205d86f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1740143139814-48053dcd76d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1775651966150-8a476032e612?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1731533622011-155f51dfe8bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Ceylon Hessonite (Gomed) 5.8ct crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित सीलोन गोमेद रत्न।",
@@ -2272,9 +2201,8 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1708220040824-b273dd0a17cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://plus.unsplash.com/premium_photo-1670612021203-16f6c27bf0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "https://images.unsplash.com/photo-1615197419962-90f21da0956d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1778517304205-b0f999e4788c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://images.unsplash.com/photo-1626470490307-5e7aae84b32a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "description": "Lehsunia Cat's Eye 4.9ct crafted by S. V. Jewellers master artisans with GII / IGI Gemstone Report assurance and transparent live pricing.",
     "descriptionHi": "एस. वी. ज्वेलर्स के कुशल कारीगरों द्वारा GII / IGI Gemstone Report प्रमाणन के साथ निर्मित लहसुनिया कैट्स आई रत्न।",

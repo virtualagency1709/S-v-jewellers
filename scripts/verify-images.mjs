@@ -18,6 +18,9 @@ for (const file of filesToScan) {
   let match;
   while ((match = urlRegex.exec(content)) !== null) {
     const rawUrl = match[1];
+    if (rawUrl.includes("plus.unsplash.com")) {
+      duplicates.push({ url: rawUrl, firstIn: file, duplicateIn: "WATERMARKED_PLUS_URL" });
+    }
     const normalized = rawUrl.split("?")[0];
     if (seen.has(normalized)) {
       duplicates.push({ url: normalized, firstIn: seen.get(normalized), duplicateIn: file });
