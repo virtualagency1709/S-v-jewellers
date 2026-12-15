@@ -86,11 +86,14 @@ export function Footer() {
             <div className="space-y-2.5 text-xs text-[#A9B1BD]">
               <p className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-[#D4B483] shrink-0 mt-0.5" />
-                <span>Zaveri Heritage Arcade, MG Road, Johari Bazaar, Jaipur / Mumbai, India</span>
+                <span>
+                  Vaibhav Tower, Vastrapur, Gl/7, Premchand Nagar Rd, near Mansi Towers, opp. Nalanda Complex,
+                  Vastrapur, Ahmedabad, Gujarat 380015
+                </span>
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#D4B483] shrink-0" />
-                <a href="tel:+919820000000" className="hover:text-[#F0D9A8]">+91 98200 00000</a>
+                <a href="tel:07926765091" className="hover:text-[#F0D9A8]">079 2676 5091 (Mon–Sat: 10:30 AM – 8 PM)</a>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#D4B483] shrink-0" />
@@ -99,8 +102,8 @@ export function Footer() {
             </div>
             <div className="mt-4 rounded-xl overflow-hidden border border-[#D4B483]/25 h-28 bg-[#1B2430]">
               <iframe
-                title="S. V. Jewellers Location"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=75.815%2C26.912%2C75.835%2C26.926&layer=mapnik"
+                title="S. V. Jewellers Vastrapur Location"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=72.521%2C23.028%2C72.539%2C23.040&layer=mapnik"
                 className="w-full h-full border-0 opacity-80 grayscale contrast-125"
                 loading="lazy"
               />
