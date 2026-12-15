@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { serverStore } from "@/lib/serverStore";
 import { CustomOrderRequest } from "@/lib/types";
+import { isAdminAuthenticated } from "@/lib/adminAuth";
 
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
@@ -10,6 +11,9 @@ export async function GET(req: NextRequest) {
       (o) => o.quotationNumber?.toLowerCase() === quotation.toLowerCase()
     );
     return NextResponse.json({ order: found || null });
+  }
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   return NextResponse.json({ orders: serverStore.customOrders });
 }
@@ -45,6 +49,9 @@ export async function POST(req: NextRequest) {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const { id, status } = await req.json();
     const order = serverStore.customOrders.find((o) => o.id === id);

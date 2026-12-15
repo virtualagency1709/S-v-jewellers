@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { TrendingUp, Package, Sparkles, ShoppingBag, Download, Shield } from "lucide-react";
+import { useEffect, useState, useCallback } from "react";
+import Image from "next/image";
+import { TrendingUp, Package, Sparkles, ShoppingBag, Download, Shield, Lock, LogOut, Eye, EyeOff } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
 import { formatINR } from "@/lib/pricing";
 import { PRODUCTS } from "@/data/products";
@@ -10,6 +11,13 @@ import { OrderRecord } from "@/lib/serverStore";
 
 export default function AdminDashboardPage() {
   const { rates, refreshRates, showToast } = useStore();
+  const [authChecked, setAuthChecked] = useState(false);
+  const [authenticated, setAuthenticated] = useState(false);
+  const [password, setPassword] = useState("");
+  const [showPass, setShowPass] = useState(false);
+  const [authError, setAuthError] = useState<string | null>(null);
+  const [loggingIn, setLoggingIn] = useState(false);
+
   const [role, setRole] = useState<"Owner" | "Manager" | "Staff">("Owner");
   const [tab, setTab] = useState<"overview" | "rates" | "orders" | "custom" | "products">("overview");
 
@@ -34,7 +42,7 @@ export default function AdminDashboardPage() {
     });
   }, [rates]);
 
-  const loadData = async () => {
+  const loadData = useCallback(async () => {
     const [oRes, cRes] = await Promise.all([fetch("/api/orders"), fetch("/api/custom-orders")]);
     if (oRes.ok) {
       const d = await oRes.json();
@@ -44,11 +52,49 @@ export default function AdminDashboardPage() {
       const d = await cRes.json();
       setCustomOrders(d.orders || []);
     }
-  };
+  }, []);
 
   useEffect(() => {
-    loadData();
-  }, []);
+    fetch("/api/admin/auth")
+      .then((r) => r.json())
+      .then((d) => {
+        setAuthenticated(Boolean(d.authenticated));
+        setAuthChecked(true);
+        if (d.authenticated) loadData();
+      })
+      .catch(() => setAuthChecked(true));
+  }, [loadData]);
+
+  const handleLogin = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoggingIn(true);
+    setAuthError(null);
+    try {
+      const res = await fetch("/api/admin/auth", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+      if (res.ok) {
+        setAuthenticated(true);
+        setPassword("");
+        showToast("Admin Vault unlocked");
+        loadData();
+      } else {
+        setAuthError("Incorrect admin password. Access denied.");
+      }
+    } finally {
+      setLoggingIn(false);
+    }
+  };
+
+  const handleLogout = async () => {
+    await fetch("/api/admin/auth", { method: "DELETE" });
+    setAuthenticated(false);
+    setOrders([]);
+    setCustomOrders([]);
+    showToast("Admin session locked");
+  };
 
   const handleRateOverride = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -59,7 +105,9 @@ export default function AdminDashboardPage() {
     });
     if (res.ok) {
       await refreshRates();
-      showToast("Live gold & silver rates updated across all 40+ products!");
+      showToast("Live gold & silver rates updated across all 64 products!");
+    } else {
+      showToast("Session expired. Please login again.");
     }
   };
 
@@ -94,6 +142,68 @@ export default function AdminDashboardPage() {
     a.click();
   };
 
+  if (!authChecked) {
+    return (
+      <div className="min-h-[70vh] flex items-center justify-center text-xs text-[#A9B1BD]">
+        Verifying Admin Security...
+      </div>
+    );
+  }
+
+  if (!authenticated) {
+    return (
+      <div className="min-h-[75vh] flex items-center justify-center px-4 py-12">
+        <form
+          onSubmit={handleLogin}
+          className="glass-card rounded-3xl p-8 max-w-md w-full border border-[#D4B483]/50 shadow-2xl space-y-5 text-center"
+        >
+          <div className="relative w-16 h-16 mx-auto rounded-full overflow-hidden border border-[#D4B483]/70">
+            <Image src="/images/sv-logo.jpg" alt="S. V. Jewellers Admin" fill className="object-cover" />
+          </div>
+          <div>
+            <span className="text-[10px] uppercase tracking-[0.28em] text-[#D4B483] flex items-center justify-center gap-1">
+              <Lock className="w-3 h-3" /> Private Admin Vault
+            </span>
+            <h1 className="font-heading text-2xl gold-gradient-text mt-1">Admin Login Required</h1>
+            <p className="text-xs text-[#A9B1BD] mt-1">
+              Only authorised S. V. Jewellers administrators may access this dashboard.
+            </p>
+          </div>
+
+          <div className="relative text-left">
+            <input
+              type={showPass ? "text" : "password"}
+              required
+              autoFocus
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              placeholder="Enter Admin Password"
+              className="w-full px-4 py-3 pr-11 rounded-xl bg-[#11171F] border border-[#D4B483]/35 text-xs sm:text-sm text-[#F5EFE6] focus:outline-none focus:border-[#F0D9A8]"
+            />
+            <button
+              type="button"
+              onClick={() => setShowPass((v) => !v)}
+              aria-label="Toggle password visibility"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-[#A9B1BD] hover:text-[#F0D9A8]"
+            >
+              {showPass ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+            </button>
+          </div>
+
+          {authError && <p className="text-xs text-rose-400">{authError}</p>}
+
+          <button
+            type="submit"
+            disabled={loggingIn}
+            className="w-full py-3.5 rounded-xl btn-gold-shimmer text-xs uppercase tracking-wider"
+          >
+            {loggingIn ? "Unlocking..." : "Unlock Admin Dashboard"}
+          </button>
+        </form>
+      </div>
+    );
+  }
+
   const totalRevenue = orders.reduce((s, o) => s + o.totalAmount, 0);
   const lowStock = PRODUCTS.filter((p) => p.stockCount <= 4);
 
@@ -106,7 +216,7 @@ export default function AdminDashboardPage() {
           </span>
           <h1 className="font-heading text-3xl gold-gradient-text">Admin Dashboard</h1>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl glass-card text-xs">
             <Shield className="w-4 h-4 text-[#D4B483]" />
             <span>Role:</span>
@@ -122,6 +232,9 @@ export default function AdminDashboardPage() {
           </div>
           <button onClick={exportCsv} className="px-4 py-2 rounded-xl btn-outline-gold text-xs flex items-center gap-1.5">
             <Download className="w-3.5 h-3.5" /> Export CSV
+          </button>
+          <button onClick={handleLogout} className="px-4 py-2 rounded-xl bg-rose-600/80 hover:bg-rose-500 text-white text-xs flex items-center gap-1.5">
+            <LogOut className="w-3.5 h-3.5" /> Lock / Logout
           </button>
         </div>
       </div>

@@ -1,11 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import { serverStore } from "@/lib/serverStore";
+import { isAdminAuthenticated } from "@/lib/adminAuth";
 
 export async function GET() {
   return NextResponse.json(serverStore.rates);
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const body = await req.json();
     const gold24k = Number(body.gold24k ?? serverStore.rates.gold24k);

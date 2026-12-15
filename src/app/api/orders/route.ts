@@ -1,7 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { serverStore, OrderRecord } from "@/lib/serverStore";
+import { isAdminAuthenticated } from "@/lib/adminAuth";
 
 export async function GET() {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   return NextResponse.json({ orders: serverStore.orders });
 }
 
@@ -38,6 +42,9 @@ export async function POST(req: NextRequest) {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const { id, status } = await req.json();
     const order = serverStore.orders.find((o) => o.id === id);

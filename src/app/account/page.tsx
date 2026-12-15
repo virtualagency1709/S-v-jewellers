@@ -23,11 +23,11 @@ export default function AccountPage() {
           </div>
         </div>
         <div className="flex flex-wrap gap-3">
-          <Link href="/custom-order" className="px-5 py-2.5 rounded-full btn-gold-shimmer text-xs flex items-center gap-1.5">
+          <Link href="/customise" className="px-5 py-2.5 rounded-full btn-gold-shimmer text-xs flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5" /> Track Custom Order
           </Link>
-          <Link href="/admin" className="px-5 py-2.5 rounded-full btn-outline-gold text-xs">
-            Admin Portal
+          <Link href="/collections" className="px-5 py-2.5 rounded-full btn-outline-gold text-xs">
+            Browse Collections
           </Link>
         </div>
       </div>
