@@ -1,0 +1,16 @@
+{
+  "name": "S. V. Jewellers",
+  "short_name": "SV Jewellers",
+  "description": "Customise Premium Jewellery As Per Your Choice",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11171F",
+  "theme_color": "#D4B483",
+  "icons": [
+    {
+      "src": "/images/sv-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

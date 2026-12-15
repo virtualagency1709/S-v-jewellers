@@ -1,0 +1,169 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  CUSTOMER
+  STAFF
+  MANAGER
+  OWNER
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  IN_MAKING
+  QUALITY_CHECK
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+enum CustomOrderStatus {
+  RECEIVED
+  DESIGN_APPROVED
+  IN_MAKING
+  QUALITY_CHECK
+  SHIPPED
+}
+
+model User {
+  id           String        @id @default(cuid())
+  name         String
+  email        String        @unique
+  phone        String?       @unique
+  passwordHash String?
+  role         Role          @default(CUSTOMER)
+  createdAt    DateTime      @default(now())
+  orders       Order[]
+  customOrders CustomOrder[]
+  reviews      Review[]
+}
+
+model MetalRate {
+  id        String   @id @default(cuid())
+  gold24k   Float
+  gold22k   Float
+  gold18k   Float
+  silver999 Float
+  silver925 Float
+  source    String   @default("IBJA Live")
+  isManual  Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+}
+
+model Product {
+  id                String      @id @default(cuid())
+  sku               String      @unique
+  huid              String?
+  name              String
+  nameHi            String
+  slug              String      @unique
+  category          String
+  metal             String
+  purity            String
+  weightGrams       Float
+  makingChargeType  String      @default("PERCENTAGE")
+  makingChargeValue Float
+  stoneCharge       Float       @default(0)
+  stoneType         String?
+  certification     String
+  gender            String
+  occasion          String
+  inStock           Boolean     @default(true)
+  stockCount        Int         @default(5)
+  images            String[]
+  description       String
+  descriptionHi     String
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+  reviews           Review[]
+  orderItems        OrderItem[]
+}
+
+model Order {
+  id            String      @id @default(cuid())
+  orderNumber   String      @unique
+  invoiceNumber String      @unique
+  userId        String?
+  user          User?       @relation(fields: [userId], references: [id])
+  customerName  String
+  phone         String
+  email         String
+  address       String
+  pincode       String
+  paymentMethod String
+  paymentId     String?
+  subtotal      Float
+  gstAmount     Float
+  discount      Float       @default(0)
+  totalAmount   Float
+  status        OrderStatus @default(CONFIRMED)
+  giftWrap      Boolean     @default(false)
+  giftMessage   String?
+  createdAt     DateTime    @default(now())
+  items         OrderItem[]
+}
+
+model OrderItem {
+  id        String  @id @default(cuid())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id])
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  quantity  Int
+  unitPrice Float
+  size      String?
+}
+
+model CustomOrder {
+  id                String            @id @default(cuid())
+  quotationNumber   String            @unique
+  userId            String?
+  user              User?             @relation(fields: [userId], references: [id])
+  customerName      String
+  phone             String
+  email             String
+  jewelleryType     String
+  metal             String
+  purity            String
+  stonePreference   String
+  approxWeightGrams Float
+  budgetInr         Float
+  size              String
+  occasion          String
+  deadline          String
+  description       String
+  referenceImages   String[]
+  status            CustomOrderStatus @default(RECEIVED)
+  quotedAmount      Float?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id])
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  author    String
+  rating    Int
+  comment   String
+  approved  Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Coupon {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  discountInr Float
+  minOrderInr Float    @default(10000)
+  active      Boolean  @default(true)
+  expiresAt   DateTime?
+}
