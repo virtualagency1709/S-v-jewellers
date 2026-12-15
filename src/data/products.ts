@@ -1762,7 +1762,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 18,
     "images": [
-      "https://images.unsplash.com/photo-1786340838725-a411de940c9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/999-pure-silver-laxmi-ganesh-idol.jpg",
       "https://plus.unsplash.com/premium_photo-1670612021006-a61be1729451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://plus.unsplash.com/premium_photo-1664392243195-84cf230a11f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1796,7 +1796,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 25,
     "images": [
-      "https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/royal-nakshi-silver-pooja-thali.jpg",
       "https://images.unsplash.com/photo-1786310146702-869307a90194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://images.unsplash.com/photo-1695023265600-07f536e8ca4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1830,7 +1830,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 32,
     "images": [
-      "https://images.unsplash.com/photo-1695023267130-c5bcdfd151d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/999-silver-swastik-coin-20g.jpg",
       "https://images.unsplash.com/photo-1786310146761-706f601324f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://plus.unsplash.com/premium_photo-1693011409981-d6033b77df51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1864,7 +1864,7 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 39,
     "images": [
-      "https://images.unsplash.com/photo-1695023264743-7f1448deb7f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/silver-baby-bowl-spoon-set.jpg",
       "https://images.unsplash.com/photo-1775651958524-e128964602cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://images.unsplash.com/photo-1748370973875-4f75b2f3d4db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1898,7 +1898,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.7,
     "reviewCount": 46,
     "images": [
-      "https://images.unsplash.com/photo-1685552285986-a97b76fe54c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/handcrafted-silver-glass-pair.jpg",
       "https://images.unsplash.com/photo-1662434921965-3b71f180c6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://plus.unsplash.com/premium_photo-1739841781605-2f16957513b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1932,7 +1932,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewCount": 53,
     "images": [
-      "https://images.unsplash.com/photo-1685552285979-ec5e04a4efa1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/999-silver-diya-kalash-set.jpg",
       "https://images.unsplash.com/photo-1623449567043-e0cad8ee793a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://images.unsplash.com/photo-1658402218554-f108f838f106?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -1966,7 +1966,7 @@ export const PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewCount": 60,
     "images": [
-      "https://images.unsplash.com/photo-1788606498560-88d61f8a2153?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/silver-tulsi-plant-gift-article.jpg",
       "https://plus.unsplash.com/premium_photo-1674581215484-e6242a37c51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://plus.unsplash.com/premium_photo-1677596530876-504c24c9698f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
@@ -2000,7 +2000,7 @@ export const PRODUCTS: Product[] = [
     "rating": 5,
     "reviewCount": 67,
     "images": [
-      "https://images.unsplash.com/photo-1766602459161-2462d99c9fd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "/images/products/999-silver-bal-gopal-idol.jpg",
       "https://images.unsplash.com/photo-1714188662061-7189b3f81a9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "https://images.unsplash.com/photo-1736605407810-86c6322e1c9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],

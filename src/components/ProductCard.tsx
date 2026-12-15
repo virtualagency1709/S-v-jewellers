@@ -107,8 +107,8 @@ export function ProductCard({ product }: { product: Product }) {
               {product.rating.toFixed(1)}
             </span>
           </div>
-          <Link href={`/products/${product.slug}`}>
-            <h3 className="font-heading text-sm sm:text-base font-medium line-clamp-1 hover:text-[#D4B483] transition">
+          <Link href={`/product/${product.slug}`}>
+            <h3 className="font-heading text-sm sm:text-base font-medium line-clamp-2 min-h-[2.5rem] leading-snug hover:text-[#D4B483] transition">
               {displayName}
             </h3>
           </Link>
