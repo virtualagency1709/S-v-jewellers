@@ -29,6 +29,7 @@ export interface Product {
   slug: string;
   category: CategorySlug;
   categoryLabel: string;
+  subCategory: string;
   metal: MetalType;
   purity: PurityType;
   weightGrams: number;

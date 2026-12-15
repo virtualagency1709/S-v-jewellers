@@ -50,14 +50,14 @@ export function Footer() {
               Collections & Bespoke
             </h4>
             <ul className="space-y-2.5 text-xs text-[#A9B1BD]">
-              <li><Link href="/shop?category=real-diamond-jewellery" className="hover:text-[#F0D9A8]">Real Diamond Jewellery</Link></li>
-              <li><Link href="/shop?category=plain-gold-jewellery" className="hover:text-[#F0D9A8]">22K Plain Gold Jewellery</Link></li>
-              <li><Link href="/shop?category=rose-gold-jewellery" className="hover:text-[#F0D9A8]">18K Rose Gold Jewellery</Link></li>
-              <li><Link href="/shop?category=sterling-925-silver" className="hover:text-[#F0D9A8]">Sterling 925 Silver</Link></li>
-              <li><Link href="/shop?category=silver-articles" className="hover:text-[#F0D9A8]">Silver Pooja Articles</Link></li>
-              <li><Link href="/shop?category=real-precious-stones" className="hover:text-[#F0D9A8]">Certified Precious Stones</Link></li>
-              <li><Link href="/custom-order" className="text-[#D4B483] hover:text-[#F0D9A8]">Customise Your Jewellery</Link></li>
-              <li><Link href="/quiz" className="hover:text-[#F0D9A8]">AI Jewellery Finder Quiz</Link></li>
+              <li><Link href="/collections/real-diamond-jewellery" className="hover:text-[#F0D9A8]">Real Diamond Jewellery</Link></li>
+              <li><Link href="/collections/plain-gold-jewellery" className="hover:text-[#F0D9A8]">22K Plain Gold Jewellery</Link></li>
+              <li><Link href="/collections/rose-gold-jewellery" className="hover:text-[#F0D9A8]">18K Rose Gold Jewellery</Link></li>
+              <li><Link href="/collections/sterling-925-silver" className="hover:text-[#F0D9A8]">Sterling 925 Silver</Link></li>
+              <li><Link href="/collections/silver-articles" className="hover:text-[#F0D9A8]">Silver Pooja Articles</Link></li>
+              <li><Link href="/collections/real-precious-stones" className="hover:text-[#F0D9A8]">Certified Precious Stones</Link></li>
+              <li><Link href="/customise" className="text-[#D4B483] hover:text-[#F0D9A8]">Customise Your Jewellery</Link></li>
+              <li><Link href="/order-tracking" className="hover:text-[#F0D9A8]">Track Custom Order</Link></li>
             </ul>
           </div>
 
@@ -67,14 +67,15 @@ export function Footer() {
               Trust & Policies
             </h4>
             <ul className="space-y-2.5 text-xs text-[#A9B1BD]">
-              <li><Link href="/about" className="hover:text-[#F0D9A8]">About S. V. Jewellers</Link></li>
-              <li><Link href="/care-guide" className="hover:text-[#F0D9A8]">Jewellery Care & 4Cs Guide</Link></li>
-              <li><Link href="/gold-scheme" className="hover:text-[#F0D9A8]">SwarnaVriddhi Monthly Plan</Link></li>
-              <li><Link href="/policies#exchange" className="hover:text-[#F0D9A8]">Lifetime Buy-Back & Exchange</Link></li>
-              <li><Link href="/policies#shipping" className="hover:text-[#F0D9A8]">Insured Shipping & Returns</Link></li>
-              <li><Link href="/policies#privacy" className="hover:text-[#F0D9A8]">Privacy Policy & Terms</Link></li>
+              <li><Link href="/heritage" className="hover:text-[#F0D9A8]">About S. V. Jewellers</Link></li>
+              <li><Link href="/diamond-guide" className="hover:text-[#F0D9A8]">Diamond 4Cs Guide</Link></li>
+              <li><Link href="/jewellery-care" className="hover:text-[#F0D9A8]">Jewellery Care Guide</Link></li>
+              <li><Link href="/gold-savings-scheme" className="hover:text-[#F0D9A8]">SwarnaVriddhi 11+1 Plan</Link></li>
+              <li><Link href="/buyback-exchange" className="hover:text-[#F0D9A8]">Lifetime Buy-Back & Exchange</Link></li>
+              <li><Link href="/shipping-returns" className="hover:text-[#F0D9A8]">Insured Shipping & Returns</Link></li>
+              <li><Link href="/faq" className="hover:text-[#F0D9A8]">FAQ</Link></li>
+              <li><Link href="/privacy-policy" className="hover:text-[#F0D9A8]">Privacy Policy</Link> & <Link href="/terms" className="hover:text-[#F0D9A8]">Terms</Link></li>
               <li><Link href="/contact" className="hover:text-[#F0D9A8]">Book Video-Call Appointment</Link></li>
-              <li><Link href="/admin" className="hover:text-[#F0D9A8]">Admin Portal</Link></li>
             </ul>
           </div>
 

@@ -14,79 +14,112 @@ import {
   Moon,
   Languages,
   Sparkles,
-  TrendingUp,
+  ChevronDown,
 } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
-import { formatINR } from "@/lib/pricing";
+import { CATEGORIES } from "@/data/categories";
+
+const ANNOUNCEMENTS = [
+  "Free Insured Shipping • Lifetime Exchange • Making Charges from 8%",
+  "BIS 916 HUID Hallmarked Gold • IGI & GIA Certified Natural Diamonds",
+  "Customise Premium Jewellery As Per Your Choice • 3D CAD Preview in 24 Hrs",
+];
+
+const MEGA_MENUS: Record<string, { title: string; links: { label: string; href: string }[] }> = {
+  "/collections": {
+    title: "All 8 Fine Jewellery Worlds",
+    links: CATEGORIES.map((c) => ({ label: c.title, href: `/collections/${c.slug}` })),
+  },
+  "/diamonds": {
+    title: "Real Diamond Jewellery",
+    links: [
+      { label: "Diamond Solitaire Rings", href: "/collections/real-diamond-jewellery?sub=Rings" },
+      { label: "Diamond Earrings & Drops", href: "/collections/real-diamond-jewellery?sub=Earrings" },
+      { label: "Diamond Necklaces & Chokers", href: "/collections/real-diamond-jewellery?sub=Necklaces" },
+      { label: "Diamond Mangalsutra", href: "/collections/real-diamond-jewellery?sub=Mangalsutra" },
+      { label: "Diamond 4Cs Guide", href: "/diamond-guide" },
+    ],
+  },
+  "/gold": {
+    title: "22K & 18K Gold Collections",
+    links: [
+      { label: "22K Plain Gold Jewellery", href: "/collections/plain-gold-jewellery" },
+      { label: "18K Rose Gold Jewellery", href: "/collections/rose-gold-jewellery" },
+      { label: "C.Z. Gold Jewellery", href: "/collections/cz-jewellery" },
+      { label: "SwarnaVriddhi Gold Scheme", href: "/gold-savings-scheme" },
+    ],
+  },
+  "/silver-articles": {
+    title: "Silver Articles & 925 Sterling",
+    links: [
+      { label: "999 Silver Pooja Thalis & Idols", href: "/collections/silver-articles" },
+      { label: "925 Sterling Silver Jewellery", href: "/collections/sterling-925-silver" },
+      { label: "Bridal Payal, Kada & Ornaments", href: "/collections/silver-ornaments" },
+      { label: "Silver Coins & Gift Articles", href: "/collections/silver-articles?sub=Coins" },
+    ],
+  },
+};
 
 export function Header() {
-  const { theme, toggleTheme, lang, toggleLang, rates, cart, wishlist } = useStore();
+  const { theme, toggleTheme, lang, toggleLang, cart, wishlist } = useStore();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [annIdx, setAnnIdx] = useState(0);
+  const [activeMega, setActiveMega] = useState<string | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const timer = setInterval(() => setAnnIdx((i) => (i + 1) % ANNOUNCEMENTS.length), 4500);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      clearInterval(timer);
+    };
   }, []);
 
   const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
   const navLinks = [
-    { href: "/shop", label: lang === "hi" ? "संग्रह" : "Collections" },
-    { href: "/custom-order", label: lang === "hi" ? "कस्टम डिज़ाइन" : "Customise" },
-    { href: "/shop?category=real-diamond-jewellery", label: lang === "hi" ? "हीरे" : "Diamonds" },
-    { href: "/shop?category=plain-gold-jewellery", label: lang === "hi" ? "सोना" : "Gold" },
-    { href: "/shop?category=silver-articles", label: lang === "hi" ? "चांदी व पूजा" : "Silver Articles" },
-    { href: "/shop?category=real-precious-stones", label: lang === "hi" ? "रत्न" : "Gemstones" },
-    { href: "/about", label: lang === "hi" ? "हमारे बारे में" : "Heritage" },
+    { href: "/collections", label: lang === "hi" ? "संग्रह" : "COLLECTIONS", hasMega: true },
+    { href: "/customise", label: lang === "hi" ? "कस्टम" : "CUSTOMISE", hasMega: false },
+    { href: "/diamonds", label: lang === "hi" ? "हीरे" : "DIAMONDS", hasMega: true },
+    { href: "/gold", label: lang === "hi" ? "सोना" : "GOLD", hasMega: true },
+    { href: "/silver-articles", label: lang === "hi" ? "चांदी" : "SILVER ARTICLES", hasMega: true },
+    { href: "/gemstones", label: lang === "hi" ? "रत्न" : "GEMSTONES", hasMega: false },
+    { href: "/heritage", label: lang === "hi" ? "विरासत" : "HERITAGE", hasMega: false },
   ];
 
   return (
     <>
       <header
+        onMouseLeave={() => setActiveMega(null)}
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           scrolled
             ? "bg-[#11171F]/95 backdrop-blur-md shadow-[0_6px_30px_rgba(0,0,0,0.45)] border-b border-[#D4B483]/25"
-            : "bg-gradient-to-b from-[#11171F]/90 via-[#11171F]/55 to-transparent"
+            : "bg-gradient-to-b from-[#11171F]/95 via-[#11171F]/75 to-transparent"
         }`}
       >
-        {/* Top Live Bullion Rate Ticker */}
-        <div className="bg-[#11171F] border-b border-[#D4B483]/20 text-[11px] sm:text-xs py-1.5 overflow-hidden">
-          <div className="animate-marquee flex items-center gap-8 text-[#F5EFE6]">
-            {[0, 1].map((dup) => (
-              <div key={dup} className="flex items-center gap-8 shrink-0 px-4">
-                <span className="flex items-center gap-1.5 text-[#F0D9A8] font-medium">
-                  <TrendingUp className="w-3.5 h-3.5 text-[#D4B483]" />
-                  {lang === "hi" ? "आज के लाइव भाव:" : "TODAY'S LIVE RATES:"}
-                </span>
-                <span>24K Gold: <strong className="text-[#F0D9A8]">{formatINR(rates.gold24k)}/g</strong></span>
-                <span>22K Gold: <strong className="text-[#F0D9A8]">{formatINR(rates.gold22k)}/g</strong></span>
-                <span>18K Gold: <strong className="text-[#F0D9A8]">{formatINR(rates.gold18k)}/g</strong></span>
-                <span>Silver 999: <strong className="text-[#F0D9A8]">{formatINR(rates.silver999)}/g</strong></span>
-                <span>Silver 925: <strong className="text-[#F0D9A8]">{formatINR(rates.silver925)}/g</strong></span>
-                <span className="text-[#A9B1BD]">• BIS 916 HUID & IGI Certified • Free Insured Pan-India Delivery</span>
-              </div>
-            ))}
-          </div>
+        {/* Top Rotating Announcement Bar */}
+        <div className="bg-[#11171F] border-b border-[#D4B483]/20 text-[11px] sm:text-xs py-1.5 px-4 text-center text-[#F0D9A8] tracking-wide">
+          <span>{ANNOUNCEMENTS[annIdx]}</span>
         </div>
 
         {/* Main Navigation Bar */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
-          {/* Mobile Menu Toggle */}
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+          {/* Mobile Menu Toggle (< 1100px) */}
           <button
             onClick={() => setMobileOpen(true)}
-            className="lg:hidden p-2 text-[#F5EFE6] hover:text-[#D4B483]"
+            className="min-[1100px]:hidden p-2 text-[#F5EFE6] hover:text-[#D4B483]"
             aria-label="Open menu"
           >
             <Menu className="w-6 h-6" />
           </button>
 
-          {/* Brand Logo */}
+          {/* Brand Logo (56-60px with soft gold glow) */}
           <Link href="/" className="flex items-center gap-3 shrink-0 group">
-            <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden border border-[#D4B483]/60 shadow-[0_0_18px_rgba(212,180,131,0.25)] group-hover:border-[#F0D9A8] transition">
+            <div className="relative w-14 h-14 sm:w-[58px] sm:h-[58px] rounded-full overflow-hidden border border-[#D4B483]/70 shadow-[0_0_24px_rgba(212,180,131,0.38)] group-hover:border-[#F0D9A8] transition">
               <Image
                 src="/images/sv-logo.jpg"
                 alt="S. V. Jewellers Logo"
@@ -95,31 +128,37 @@ export function Header() {
                 priority
               />
             </div>
-            <div className="hidden sm:block">
-              <span className="block font-heading text-base sm:text-lg tracking-[0.22em] gold-gradient-text font-semibold">
+            <div className="hidden sm:block whitespace-nowrap">
+              <span className="block font-heading text-base sm:text-lg tracking-[0.2em] gold-gradient-text font-semibold">
                 S. V. JEWELLERS
               </span>
-              <span className="block text-[10px] tracking-[0.18em] text-[#A9B1BD] uppercase">
+              <span className="block text-[10px] tracking-[0.16em] text-[#A9B1BD] uppercase">
                 Bespoke Luxury • India
               </span>
             </div>
           </Link>
 
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-6 text-xs uppercase tracking-[0.14em] text-[#F5EFE6]">
+          {/* Desktop Nav (>= 1100px, single line, whitespace-nowrap) */}
+          <nav className="hidden min-[1100px]:flex items-center gap-5 xl:gap-6 text-[13px] uppercase tracking-[0.11em] text-[#F5EFE6]">
             {navLinks.map((link) => (
-              <Link
+              <div
                 key={link.href}
-                href={link.href}
-                className="hover:text-[#F0D9A8] transition relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#D4B483] hover:after:w-full after:transition-all"
+                onMouseEnter={() => setActiveMega(link.hasMega ? link.href : null)}
+                className="relative"
               >
-                {link.label}
-              </Link>
+                <Link
+                  href={link.href}
+                  className="whitespace-nowrap inline-flex items-center gap-1 hover:text-[#F0D9A8] transition py-2 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-[#D4B483] hover:after:w-full after:transition-all"
+                >
+                  {link.label}
+                  {link.hasMega && <ChevronDown className="w-3 h-3 opacity-70" />}
+                </Link>
+              </div>
             ))}
           </nav>
 
           {/* Utility Icons */}
-          <div className="flex items-center gap-1.5 sm:gap-3 text-[#F5EFE6]">
+          <div className="flex items-center gap-1 sm:gap-2 text-[#F5EFE6] shrink-0">
             <button
               onClick={() => setSearchOpen(true)}
               aria-label="Search Jewellery"
@@ -182,6 +221,29 @@ export function Header() {
             </Link>
           </div>
         </div>
+
+        {/* Desktop Mega Menu Dropdown */}
+        {activeMega && MEGA_MENUS[activeMega] && (
+          <div className="hidden min-[1100px]:block bg-[#11171F]/98 border-t border-b border-[#D4B483]/30 shadow-2xl">
+            <div className="max-w-5xl mx-auto px-6 py-6">
+              <p className="font-heading text-xs uppercase tracking-[0.22em] text-[#D4B483] mb-3">
+                {MEGA_MENUS[activeMega].title}
+              </p>
+              <div className="grid grid-cols-3 gap-3">
+                {MEGA_MENUS[activeMega].links.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setActiveMega(null)}
+                    className="px-3.5 py-2.5 rounded-xl bg-[#1B2430]/70 border border-[#D4B483]/20 hover:border-[#F0D9A8] text-xs text-[#F5EFE6] hover:text-[#F0D9A8] transition"
+                  >
+                    {item.label} →
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
       </header>
 
       {/* Search Overlay */}
@@ -200,7 +262,7 @@ export function Header() {
               onSubmit={(e) => {
                 e.preventDefault();
                 setSearchOpen(false);
-                window.location.href = `/shop?q=${encodeURIComponent(searchQuery)}`;
+                window.location.href = `/search?q=${encodeURIComponent(searchQuery)}`;
               }}
               className="flex gap-2"
             >
@@ -221,7 +283,7 @@ export function Header() {
               {["Solitaire", "Mangalsutra", "Rose Gold", "Pooja Thali", "Ruby", "Payal"].map((tag) => (
                 <Link
                   key={tag}
-                  href={`/shop?q=${encodeURIComponent(tag)}`}
+                  href={`/search?q=${encodeURIComponent(tag)}`}
                   onClick={() => setSearchOpen(false)}
                   className="px-3 py-1 rounded-full border border-[#D4B483]/25 hover:border-[#D4B483] hover:text-[#F0D9A8]"
                 >
@@ -233,52 +295,56 @@ export function Header() {
         </div>
       )}
 
-      {/* Mobile Drawer */}
+      {/* Full-Screen Navy Mobile Drawer (< 1100px) */}
       {mobileOpen && (
-        <div className="fixed inset-0 z-[70] bg-black/70 backdrop-blur-sm lg:hidden">
-          <div className="w-80 max-w-[85vw] h-full bg-[#11171F] border-r border-[#D4B483]/30 p-6 flex flex-col justify-between">
-            <div>
-              <div className="flex items-center justify-between pb-4 border-b border-[#D4B483]/20">
+        <div className="fixed inset-0 z-[80] bg-[#11171F] text-[#F5EFE6] p-6 flex flex-col justify-between overflow-y-auto min-[1100px]:hidden">
+          <div>
+            <div className="flex items-center justify-between pb-4 border-b border-[#D4B483]/25">
+              <div className="flex items-center gap-3">
+                <Image src="/images/sv-logo.jpg" alt="SV" width={44} height={44} className="rounded-full border border-[#D4B483]" />
                 <span className="font-heading tracking-[0.2em] gold-gradient-text font-semibold">
                   S. V. JEWELLERS
                 </span>
-                <button onClick={() => setMobileOpen(false)} className="text-[#F5EFE6]">
-                  <X className="w-6 h-6" />
-                </button>
               </div>
-              <nav className="mt-6 flex flex-col gap-4 text-sm uppercase tracking-wider text-[#F5EFE6]">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    onClick={() => setMobileOpen(false)}
-                    className="py-1.5 border-b border-[#D4B483]/10 hover:text-[#F0D9A8]"
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-                <Link href="/quiz" onClick={() => setMobileOpen(false)} className="py-1.5 text-[#F0D9A8]">
-                  AI Jewellery Finder
-                </Link>
-                <Link href="/admin" onClick={() => setMobileOpen(false)} className="py-1.5 text-[#A9B1BD]">
-                  Admin Dashboard
-                </Link>
-              </nav>
-            </div>
-            <div className="pt-4 border-t border-[#D4B483]/20 flex items-center justify-between">
-              <button
-                onClick={toggleLang}
-                className="px-3 py-1.5 rounded-lg border border-[#D4B483]/30 text-xs text-[#F5EFE6]"
-              >
-                {lang === "en" ? "हिन्दी में देखें" : "View in English"}
-              </button>
-              <button
-                onClick={toggleTheme}
-                className="px-3 py-1.5 rounded-lg border border-[#D4B483]/30 text-xs text-[#F5EFE6]"
-              >
-                {theme === "navy" ? "Ivory Mode" : "Navy Mode"}
+              <button onClick={() => setMobileOpen(false)} aria-label="Close menu" className="p-2 text-[#F5EFE6]">
+                <X className="w-6 h-6" />
               </button>
             </div>
+            <nav className="mt-6 flex flex-col gap-3.5 text-sm uppercase tracking-wider">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMobileOpen(false)}
+                  className="py-2 border-b border-[#D4B483]/15 hover:text-[#F0D9A8]"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              <Link href="/order-tracking" onClick={() => setMobileOpen(false)} className="py-2 text-[#F0D9A8]">
+                Track Custom Order
+              </Link>
+              <Link href="/quiz" onClick={() => setMobileOpen(false)} className="py-2 text-[#F0D9A8]">
+                AI Jewellery Finder
+              </Link>
+              <Link href="/contact" onClick={() => setMobileOpen(false)} className="py-2 text-[#A9B1BD]">
+                Showroom & Contact
+              </Link>
+            </nav>
+          </div>
+          <div className="pt-6 border-t border-[#D4B483]/20 flex items-center justify-between">
+            <button
+              onClick={toggleLang}
+              className="px-4 py-2 rounded-lg border border-[#D4B483]/30 text-xs"
+            >
+              {lang === "en" ? "हिन्दी में देखें" : "View in English"}
+            </button>
+            <button
+              onClick={toggleTheme}
+              className="px-4 py-2 rounded-lg border border-[#D4B483]/30 text-xs"
+            >
+              {theme === "navy" ? "Ivory Mode" : "Navy Mode"}
+            </button>
           </div>
         </div>
       )}

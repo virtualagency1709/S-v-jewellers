@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import { SafeImage } from "@/components/SafeImage";
 import { Heart, Eye, ShoppingBag, GitCompare, ShieldCheck, Star } from "lucide-react";
 import { Product } from "@/lib/types";
 import { useStore } from "@/context/StoreContext";
@@ -27,9 +27,9 @@ export function ProductCard({ product }: { product: Product }) {
   return (
     <div className="group glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
       {/* Image Box */}
-      <div className="relative aspect-[4/4.2] overflow-hidden bg-[#11171F]">
-        <Link href={`/products/${product.slug}`} className="block w-full h-full">
-          <Image
+      <div className="relative aspect-square overflow-hidden bg-[#11171F]">
+        <Link href={`/product/${product.slug}`} className="block w-full h-full">
+          <SafeImage
             src={product.images[0]}
             alt={displayName}
             fill
